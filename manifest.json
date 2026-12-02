@@ -1,0 +1,9 @@
+{
+  "name": "FovSlider",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/Ryannlt/FovSlider",
+  "description": "Set your third person field of view from 60 to 150 degrees without changing your resolution or aspect ratio. Client side, nobody else needs it.",
+  "dependencies": [
+    "HoldfastModding-BepInExPack_Holdfast-5.4.2305"
+  ]
+}

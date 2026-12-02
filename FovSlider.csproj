@@ -30,6 +30,9 @@
     <Reference Include="netstandard">           <HintPath>$(ManagedDir)\netstandard.dll</HintPath>           </Reference>
     <Reference Include="UnityEngine">           <HintPath>$(ManagedDir)\UnityEngine.dll</HintPath>           </Reference>
     <Reference Include="UnityEngine.CoreModule"><HintPath>$(ManagedDir)\UnityEngine.CoreModule.dll</HintPath> </Reference>
+    <Reference Include="UnityEngine.UI"><HintPath>$(ManagedDir)\UnityEngine.UI.dll</HintPath></Reference>
+    <Reference Include="UnityEngine.UIModule"><HintPath>$(ManagedDir)\UnityEngine.UIModule.dll</HintPath></Reference>
+    <Reference Include="Unity.TextMeshPro"><HintPath>$(ManagedDir)\Unity.TextMeshPro.dll</HintPath></Reference>
     <Reference Include="Assembly-CSharp">       <HintPath>$(ManagedDir)\Assembly-CSharp.dll</HintPath>       </Reference>
     <Reference Include="HoldfastEnums.Runtime"><HintPath>$(ManagedDir)\HoldfastEnums.Runtime.dll</HintPath></Reference>
     <Reference Include="BepInEx">               <HintPath>$(BepInExDir)\BepInEx.dll</HintPath>              </Reference>

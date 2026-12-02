@@ -37,7 +37,9 @@ namespace FovSlider
 
         private static bool IsThirdPerson(CameraScriptType type)
         {
-            return type == CameraScriptType.PlayerThirdPerson || type == CameraScriptType.MountedHorseThirdPerson;
+            return type == CameraScriptType.PlayerThirdPerson
+                || type == CameraScriptType.MountedHorseThirdPerson
+                || type == CameraScriptType.SmoothOrbitCamera;
         }
     }
 }

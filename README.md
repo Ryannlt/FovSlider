@@ -8,8 +8,9 @@ person field of view. The game locks third person at 102.5 degrees, so the only 
 your resolution or play in a narrower aspect ratio with black bars. FovSlider sets it directly, anywhere from 60 to
 150 degrees.
 
-First person keeps the game's own FOV slider in the options menu. Spyglass, binocular and cannon zoom still work
-in third person, and zooming out returns to your setting.
+The orbit camera uses the same FOV, so looking around your character no longer zooms in. Spyglass, binocular and
+cannon zoom still work in third person, and zooming out returns to your setting. First person keeps the game's own
+FOV slider.
 
 This is a **client-side** mod. It changes nothing for anyone else on the server, works on any server you join,
 and nobody else needs it installed.
@@ -33,16 +34,18 @@ Steam\steamapps\common\Holdfast Nations At War\BepInEx\plugins\FovSlider\FovSlid
 Open `BepInEx\LogOutput.log` and look for:
 
 ```
-[Info   :   BepInEx] Loading [FovSlider 1.0.0]
+[Info   :   BepInEx] Loading [FovSlider 1.0.1]
 ```
 
 If it is not there, the mod was not loaded. See [Troubleshooting](#troubleshooting).
 
 ## Settings
 
-The easiest way to change the FOV is in game with
-[ConfigurationManager](https://thunderstore.io/c/holdfast-nations-at-war/p/Ryanlt/ConfigurationManager/). Press F5,
-find FovSlider and drag the slider. The camera updates as you drag.
+Open the game's settings and go to the Game tab. Under the first person camera settings there is a new Third Person
+Camera section with a Third Person FOV slider. The camera updates as you drag.
+
+[ConfigurationManager](https://thunderstore.io/c/holdfast-nations-at-war/p/Ryanlt/ConfigurationManager/) shows the
+same setting under FovSlider if you prefer it.
 
 You can also edit `BepInEx\config\com.ryannlt.fovslider.cfg`, which is written on first run. Changes made in the
 file apply the next time you start the game.
